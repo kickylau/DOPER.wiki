@@ -1,6 +1,6 @@
 ### Users
 
-*  C: As a new user, I'd like to be able to sign up for an account so that I can start creating a dog profile and book a dog walker service.
+*  C: As a new user, I'd like to be able to sign up for an account or login via demo account so that I can start creating a dog profile and book a dog walker service.
 *  R: As a current user, I want to be able to read my own profile.
 
 
