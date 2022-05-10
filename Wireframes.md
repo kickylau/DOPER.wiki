@@ -9,7 +9,9 @@
 
 ## All Reservations Page:
 
-<img width="633" alt="Screen Shot 2022-05-10 at 2 21 19 PM" src="https://user-images.githubusercontent.com/94200416/167696363-dfd42037-778d-4706-82aa-10d95122fad2.png">
+<img width="633" alt="Screen Shot 2022-05-10 at 2 30 39 PM" src="https://user-images.githubusercontent.com/94200416/167697846-9d1acc9f-aca6-443c-9285-6ad5ddcdac2c.png">
+
+
 
 
 
