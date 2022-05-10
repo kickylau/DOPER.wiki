@@ -1,11 +1,11 @@
-Users
+##Users
 
 C: As a new user, I'd like to be able to sign up for an account so that I can start creating a dog profile and book a dog walker service.
 R: As a current user, I want to be able to read my own profile.
 
 
 
-Dog Profile
+##Dog Profile
 
 As a current user, logged-in user...
 
@@ -15,7 +15,7 @@ R: I want to be able to look at all dog profile(s) that belongs to me.
 U: I want to be able to update my dog profile information.
 D: I want to be able to remove a dog profile.
 
-Reservations
+##Reservations
 
 As a current user, logged-in user...
 
