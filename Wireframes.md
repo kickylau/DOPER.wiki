@@ -4,13 +4,14 @@
 
 ## Home Page:
 
-<img width="629" alt="Screen Shot 2022-05-10 at 2 04 03 PM" src="https://user-images.githubusercontent.com/94200416/167693746-b8329a3e-9053-4f7f-96c4-520425160f59.png">
+<img width="633" alt="Screen Shot 2022-05-10 at 2 30 39 PM" src="https://user-images.githubusercontent.com/94200416/167697846-9d1acc9f-aca6-443c-9285-6ad5ddcdac2c.png">
 
 
 ## All Reservations Page:
 
-<img width="633" alt="Screen Shot 2022-05-10 at 2 30 39 PM" src="https://user-images.githubusercontent.com/94200416/167697846-9d1acc9f-aca6-443c-9285-6ad5ddcdac2c.png">
 
+
+<img width="633" alt="Screen Shot 2022-05-10 at 2 21 19 PM" src="https://user-images.githubusercontent.com/94200416/167698138-3856a5fc-f1b3-4c13-97da-f5addf88d9cf.png">
 
 
 
