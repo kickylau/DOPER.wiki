@@ -157,7 +157,7 @@ Doper is built a React frontend with a Flask backend, using PostgreSQL as a data
 
 Doper, a Rover clone, is a dog walking service website for users to reserver their dog walking service based on walkers, dogs and dates. Users are also able to create, edit, and delete any reservation towards the dog; able to create, delete any dog profiles for the dog; Make dog walking service more approachable and easier! 
 
- <img src="react-app/public/static/mainpage.png" width=auto height=auto>
+
 
 
 **Key Features**
@@ -177,7 +177,7 @@ Doper, a Rover clone, is a dog walking service website for users to reserver the
 
 
 <img width="1512" alt="Screen Shot 2022-05-22 at 7 23 07 PM" src="https://user-images.githubusercontent.com/94200416/169720511-c6e00f0c-90f8-49fe-8ff4-208ef21427c3.png">
-<img width="1512" alt="Screen Shot 2022-05-22 at 7 23 37 PM" src="https://user-images.githubusercontent.com/94200416/169720556-b6b15a34-3a25-41a6-be63-fda04ea82e43.png">
+<img width="1156" alt="Screen Shot 2022-05-22 at 7 30 44 PM" src="https://user-images.githubusercontent.com/94200416/169720727-36c8f705-e99c-4cfc-914f-6fac2a1f4f4d.png">
 
 
 
