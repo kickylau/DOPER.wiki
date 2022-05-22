@@ -20,7 +20,7 @@ Users can sign up, log in, or log in as demo user.
 
 * POST /api/pets/ : Creates a new pet profile
 
-* GET /api/pets/:id : Returns the information for one pet
+* PUT /api/pets/:id : Edits a pet profile
 
 * DELETE /api/pets/:id : Deletes a pet profile
 
@@ -28,8 +28,6 @@ Users can sign up, log in, or log in as demo user.
 * GET /api/reservations/ : Returns the information for all appointments
 
 * POST /api/reservations/ : Creates a new appointment
-
-* GET /api/reservations/:id : Returns the information for one appointment
 
 * PUT /api/reservations/:id : Edits the information for one appointment
 
