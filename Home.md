@@ -120,7 +120,8 @@ Doper is built a React frontend with a Flask backend, using PostgreSQL as a data
 <br />
 <div align="center">
   <!-- <a href="https://github.com/kickylau/DOPER/"> -->
-    <img src="react-app/public/static/icon.png" alt="Logo" width="80" height="80">
+<img height="50" height="50" alt="Screen Shot 2022-05-22 at 7 32 19 PM" src="https://user-images.githubusercontent.com/94200416/169720786-0de01d0c-a83e-40e0-826f-b399570ce3be.png">
+
   </a>
 
 <h3 align="center">Doper </h3>
